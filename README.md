@@ -1,4 +1,4 @@
-# qwixxieqwoxxie-site
+# Qwixxie Qwoxxie
 
 Support- und Datenschutzseite für die iOS App **Qwixxie Qwoxxie**.
 
